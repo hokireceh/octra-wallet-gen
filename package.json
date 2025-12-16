@@ -1,0 +1,25 @@
+{
+  "name": "@octra/wallet-gen",
+  "version": "1.0.0",
+  "description": "octra wallet generator - CLI tool",
+  "main": "./src/cli.ts",
+  "type": "module",
+  "scripts": {
+    "start": "bun src/cli.ts",
+    "dev": "bun --watch src/cli.ts",
+    "build": "bun build --compile --outfile=wallet-generator ./src/cli.ts"
+  },
+  "dependencies": {
+    "bip39": "^3.1.0",
+    "prompts": "^2.4.2",
+    "tweetnacl": "^1.0.3"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.16",
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3"
+  },
+  "keywords": ["wallet", "crypto", "ed25519", "bip39", "typescript"],
+  "author": "octra labs",
+  "license": "MIT"
+}
